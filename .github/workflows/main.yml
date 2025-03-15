@@ -16,5 +16,5 @@ jobs:
       environment: prod
       aws-assume-role-arn: "arn:aws:iam::{{ sua conta aws }}:role/{{ nome da role }}"
       aws-region: "sa-east-1"
-      aws-statefile-s3-bucket: "{{ nome do bucket s3 }}"
-      aws-lock-dynamodb-table: "{{ nome da tabela do dynamodb }}"
+      aws-statefile-s3-bucket: "vinisantana15-sa-east-1-terraform-statefile"
+      aws-lock-dynamodb-table: "vinisantana15-sa-east-1-terraform-lock"
